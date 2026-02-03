@@ -1,0 +1,24 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "rsyslog",
+	"Description": "Logging to a remote host",
+	"Category": "Other",
+	"CreatedBy": "Adam Konrad",
+	"CreatedByURL": "https://adamkonrad.com",
+	"DocsURL": "https://github.com/kixorz/unreal-rsyslog/README.md",
+	"MarketplaceURL": "",
+	"SupportURL": "https://github.com/kixorz/unreal-rsyslog/issues",
+	"EngineVersion": "5.7.0",
+	"CanContainContent": true,
+	"Installed": true,
+	"Modules": [
+		{
+			"Name": "rsyslog",
+			"Type": "Runtime",
+			"LoadingPhase": "Default",
+			"PlatformAllowList": [ "Win64", "Mac", "Linux", "Android", "iOS" ]
+		}
+	]
+}
