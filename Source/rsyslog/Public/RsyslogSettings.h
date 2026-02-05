@@ -1,4 +1,6 @@
-﻿#pragma once
+﻿// Copyright 2026 Adam Konrad
+
+#pragma once
 
 #include "CoreMinimal.h"
 #include "Engine/DeveloperSettings.h"

@@ -1,3 +1,5 @@
+// Copyright 2026 Adam Konrad
+
 #pragma once
 
 #include "Modules/ModuleManager.h"

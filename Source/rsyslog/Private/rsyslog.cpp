@@ -1,3 +1,5 @@
+// Copyright 2026 Adam Konrad
+
 #include "rsyslog.h"
 #include "RsyslogOutputDevice.h"
 #include "RsyslogSettings.h"

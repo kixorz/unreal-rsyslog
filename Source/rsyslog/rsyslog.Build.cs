@@ -1,3 +1,5 @@
+// Copyright 2026 Adam Konrad
+
 using UnrealBuildTool;
 
 public class rsyslog : ModuleRules

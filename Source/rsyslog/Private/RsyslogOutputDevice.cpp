@@ -1,4 +1,6 @@
-﻿#include "RsyslogOutputDevice.h"
+﻿// Copyright 2026 Adam Konrad
+
+#include "RsyslogOutputDevice.h"
 #include "SocketSubsystem.h"
 #include "HAL/PlatformProcess.h"
 #include "Misc/DateTime.h"

@@ -1,4 +1,6 @@
-﻿#include "RsyslogSettings.h"
+﻿// Copyright 2026 Adam Konrad
+
+#include "RsyslogSettings.h"
 
 URsyslogSettings::URsyslogSettings()
 	: bEnableRsyslog(false)
